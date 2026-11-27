@@ -6,8 +6,9 @@
 6. rynny 
 7. numerki mieszkań 
 8. drzwi : z portalem oszklonym, 
-9.  okna zaokrąglone:
-* parter: zajmujące całą długość ściany, do połowy 
+9.  okna:
+* parter: Tall Arched Industrial Window
+* piętro: Double-hung Industrial Window with Shutters
 10. metalowe schody 
 11. neon voodo shop
 12.
